@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# data, models and outputs
+data/*
+!data/README.md
+dataset/
+signatures/
+*.h5
+*.keras
+*.ttf
+*_plot.png
